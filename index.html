@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elizabeth Barazona | Portfolio</title>
+  <style>
+    /* --- RESET & BASE STYLES --- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: "Poppins", sans-serif;
+    }
+    body {
+      background-color: #0f0f0f;
+      color: #f5f5f5;
+    }
+
+    /* --- NAVIGATION --- */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: rgba(20, 20, 20, 0.9);
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+    nav a {
+      color: #f5f5f5;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: #00ffff;
+    }
+
+    /* --- SECTIONS --- */
+    section {
+      min-height: 100vh;
+      padding: 6rem 2rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    #home h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      color: #00ffff;
+    }
+
+    #home p {
+      max-width: 600px;
+      color: #ccc;
+      font-size: 1.1rem;
+    }
+
+    #about, #skills, #projects, #contact {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #00ffff;
+    }
+
+    p {
+      color: #aaa;
+      line-height: 1.6;
+    }
+
+    /* --- SKILLS --- */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    .skill {
+      background: #1a1a1a;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+    }
+
+    /* --- PROJECTS --- */
+    .project {
+      background: #1a1a1a;
+      padding: 1rem;
+      border-radius: 8px;
+      margin: 1rem 0;
+      box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+    }
+
+    /* --- CONTACT --- */
+    .contact-info {
+      margin-top: 1rem;
+      color: #ccc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      color: #777;
+      background-color: #111;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        gap: 1rem;
+      }
+      #home h1 {
+        font-size: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="home">
+    <h1>Elizabeth Barazona</h1>
+    <p>Computer Science graduate and aspiring Virtual Assistant with a passion for technology, organization, and efficiency. Welcome to my personal portfolio!</p>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hi! I'm Elizabeth, a Computer Science graduate with 10 years of experience as a Sales Executive for Suzuki. I’m transitioning into the virtual assistance and digital services field, combining my technical background and client-focused experience to provide reliable and efficient support.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">Customer Service</div>
+      <div class="skill">Data Entry</div>
+      <div class="skill">Microsoft Office</div>
+      <div class="skill">Email Management</div>
+      <div class="skill">Basic Programming</div>
+      <div class="skill">Social Media Management</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Virtual Assistant Portfolio</h3>
+      <p>A showcase of my work samples, tools I use, and my workflow as a virtual assistant.</p>
+    </div>
+    <div class="project">
+      <h3>GTA Online PH Crew Website (Concept)</h3>
+      <p>A fun side project designed to connect Filipino GTA players through Discord and community events.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Interested in working with me? Let’s connect!</p>
+    <div class="contact-info">
+      📧 Email: <a href="mailto:elizabethbarazona@gmail.com">elizabethbarazona@gmail.com</a><br />
+      🌐 LinkedIn: <a href="#" target="_blank">linkedin.com/in/elizabethbarazona</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Elizabeth Barazona. All rights reserved.
+  </footer>
+</body>
+</html>
