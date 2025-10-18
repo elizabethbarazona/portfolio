@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Elizabeth Barazona | Portfolio</title>
   <style>
-    /* --- RESET & BASE STYLES --- */
+    /* --- RESET --- */
     * {
       margin: 0;
       padding: 0;
@@ -18,7 +18,7 @@
       color: #f5f5f5;
     }
 
-    /* --- NAVIGATION --- */
+    /* --- NAVBAR --- */
     nav {
       position: fixed;
       top: 0;
@@ -41,6 +41,79 @@
       color: #00ffff;
     }
 
+    /* --- HERO SECTION --- */
+    #home {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 6rem 2rem;
+      background: radial-gradient(circle at center, #111 0%, #0a0a0a 100%);
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    /* --- PROFILE PICTURE --- */
+    .profile-pic {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin-bottom: 1rem;
+      border: 3px solid #00ffff;
+      box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+      transition: all 0.4s ease-in-out;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .profile-pic img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .profile-pic:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.8), 0 0 50px rgba(0, 255, 255, 0.4);
+      border-color: #00e6e6;
+    }
+
+    /* --- HERO TEXT --- */
+    #home h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+      color: #00ffff;
+      animation: slideDown 1s ease-in-out;
+    }
+    #home p {
+      max-width: 600px;
+      color: #ccc;
+      font-size: 1.1rem;
+      margin-bottom: 1.5rem;
+      animation: fadeInUp 1.2s ease-in-out;
+    }
+
+    /* --- DOWNLOAD BUTTON --- */
+    .resume-btn {
+      background-color: transparent;
+      color: #00ffff;
+      border: 2px solid #00ffff;
+      padding: 0.7rem 1.5rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.4s ease;
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+    }
+
+    .resume-btn:hover {
+      background-color: #00ffff;
+      color: #0f0f0f;
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.8), 0 0 50px rgba(0, 255, 255, 0.4);
+      transform: scale(1.05);
+    }
+
     /* --- SECTIONS --- */
     section {
       min-height: 100vh;
@@ -52,23 +125,6 @@
       text-align: center;
     }
 
-    #home h1 {
-      font-size: 3rem;
-      margin-bottom: 1rem;
-      color: #00ffff;
-    }
-
-    #home p {
-      max-width: 600px;
-      color: #ccc;
-      font-size: 1.1rem;
-    }
-
-    #about, #skills, #projects, #contact {
-      max-width: 900px;
-      margin: auto;
-    }
-
     h2 {
       font-size: 2rem;
       margin-bottom: 1rem;
@@ -78,6 +134,7 @@
     p {
       color: #aaa;
       line-height: 1.6;
+      max-width: 900px;
     }
 
     /* --- SKILLS --- */
@@ -93,6 +150,10 @@
       padding: 1rem;
       border-radius: 8px;
       box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+      transition: transform 0.3s;
+    }
+    .skill:hover {
+      transform: translateY(-5px);
     }
 
     /* --- PROJECTS --- */
@@ -102,6 +163,10 @@
       border-radius: 8px;
       margin: 1rem 0;
       box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+      transition: transform 0.3s;
+    }
+    .project:hover {
+      transform: scale(1.03);
     }
 
     /* --- CONTACT --- */
@@ -117,13 +182,27 @@
       background-color: #111;
     }
 
+    /* --- ANIMATIONS --- */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slideDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
     @media (max-width: 600px) {
-      nav {
-        gap: 1rem;
-      }
-      #home h1 {
-        font-size: 2.2rem;
-      }
+      nav { gap: 1rem; }
+      #home h1 { font-size: 2.2rem; }
     }
   </style>
 </head>
@@ -137,14 +216,18 @@
   </nav>
 
   <section id="home">
+    <div class="profile-pic">
+      <img src="https://via.placeholder.com/180" alt="Elizabeth Barazona Profile" />
+    </div>
     <h1>Elizabeth Barazona</h1>
-    <p>Computer Science graduate and aspiring Virtual Assistant with a passion for technology, organization, and efficiency. Welcome to my personal portfolio!</p>
+    <p>Computer Science graduate and aspiring Virtual Assistant with a passion for technology, organization, and efficiency. Welcome to my portfolio!</p>
+    <a href="Elizabeth_Barazona_Resume.pdf" class="resume-btn" download>💼 Download Resume</a>
   </section>
 
   <section id="about">
-    <h2>About Me</h2>
+    <h2>About Elizabeth</h2>
     <p>
-      Hi! I'm Elizabeth, a Computer Science graduate with 10 years of experience as a Sales Executive for Suzuki. I’m transitioning into the virtual assistance and digital services field, combining my technical background and client-focused experience to provide reliable and efficient support.
+      I’m Elizabeth Barazona, a Computer Science graduate with over 10 years of experience as a Sales Executive for Suzuki. I’m now building my career as a Virtual Assistant — combining my technical background, communication skills, and passion for organization to help clients achieve their goals effectively.
     </p>
   </section>
 
